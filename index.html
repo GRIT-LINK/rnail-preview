@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- 試作中なので検索に出さない。本番公開のときにこの行を消す -->
+<meta name="robots" content="noindex, nofollow">
+<title>R nail｜行橋市のネイルサロン・耳つぼジュエリー｜当日予約歓迎</title>
+<meta name="description" content="福岡県行橋市北泉のネイルサロン R nail。南行橋駅から徒歩5分、駐車場あり。ワンカラー4,600円から。施術時間・持ち・フォルムに自信があります。当日予約大歓迎、メンズも歓迎。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --pink: #f8c8d4;
+    --pink-light: #fdeef2;
+    --pink-deep: #d9849b;
+    --ink: #4a3a3f;
+    --ink-soft: #8a7479;
+    --white: #fffdfc;
+    --line: #06c755;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Yu Gothic", sans-serif;
+    color: var(--ink);
+    background: var(--white);
+    line-height: 1.9;
+    letter-spacing: .04em;
+  }
+  a { color: inherit; }
+  img { max-width: 100%; display: block; }
+
+  /* ヘッダー */
+  header {
+    position: sticky; top: 0; z-index: 10;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 10px 20px;
+    background: rgba(255, 253, 252, .92);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid var(--pink-light);
+  }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+  .brand-name { font-family: "Cormorant Garamond", serif; font-size: 1.5rem; font-weight: 600; }
+  nav ul { display: flex; gap: 22px; list-style: none; font-size: .9rem; }
+  nav a { text-decoration: none; }
+  nav a:hover { color: var(--pink-deep); }
+  @media (max-width: 720px) { nav { display: none; } }
+
+  /* ロゴ（Instagramのアイコン画像。正式なロゴデータをもらったら差し替える） */
+  .logo { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; }
+  .logo.big { width: 150px; height: 150px; box-shadow: 0 6px 20px rgba(217, 132, 155, .3); }
+
+  /* ファーストビュー（背景はInstagramの写真。仮） */
+  .hero {
+    min-height: 82vh;
+    display: grid; place-items: center; text-align: center;
+    padding: 60px 20px;
+    background:
+      linear-gradient(rgba(253, 238, 242, .78), rgba(253, 238, 242, .86)),
+      url("images/hero.jpg") center / cover no-repeat;
+  }
+  .hero .logo { margin: 0 auto 28px; }
+  .hero-catch { font-size: clamp(1.4rem, 4.5vw, 2.2rem); font-weight: 700; line-height: 1.6; }
+  .hero-sub { margin-top: 14px; color: var(--ink-soft); }
+  .badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 26px; }
+  .badge {
+    background: #fff; border: 1px solid var(--pink); border-radius: 999px;
+    padding: 6px 16px; font-size: .88rem;
+  }
+  .cta { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 34px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 14px 30px; border-radius: 999px;
+    text-decoration: none; font-weight: 700;
+    transition: transform .15s, box-shadow .15s;
+  }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0,0,0,.1); }
+  .btn-line { background: var(--line); color: #fff; }
+  .btn-insta { background: #fff; color: var(--ink); border: 1px solid var(--pink-deep); }
+
+  /* 共通セクション */
+  section { padding: 80px 20px; }
+  .inner { max-width: 960px; margin: 0 auto; }
+  .ttl { text-align: center; margin-bottom: 44px; }
+  .ttl-en { font-family: "Cormorant Garamond", serif; font-size: 2.4rem; color: var(--pink-deep); line-height: 1.2; }
+  .ttl-ja { font-size: .9rem; color: var(--ink-soft); }
+  .bg-pink { background: var(--pink-light); }
+
+  /* こだわり */
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+  .feature {
+    background: #fff; border-radius: 18px; padding: 30px 24px; text-align: center;
+    box-shadow: 0 4px 18px rgba(217, 132, 155, .12);
+  }
+  .feature-num { font-family: "Cormorant Garamond", serif; font-size: 2rem; color: var(--pink-deep); }
+  .feature h3 { font-size: 1.1rem; margin: 6px 0 10px; }
+  .feature p { font-size: .92rem; color: var(--ink-soft); text-align: left; }
+
+  /* メニュー */
+  .menu { background: #fff; border-radius: 18px; padding: 10px 30px; box-shadow: 0 4px 18px rgba(217, 132, 155, .12); }
+  .menu-row {
+    display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+    padding: 20px 0; border-bottom: 1px dashed var(--pink);
+  }
+  .menu-row:last-child { border-bottom: none; }
+  .menu-name { font-weight: 700; }
+  .menu-note { display: block; font-size: .82rem; font-weight: 400; color: var(--ink-soft); }
+  .menu-price { white-space: nowrap; font-weight: 700; font-size: 1.15rem; }
+  .menu-price small { font-size: .75rem; font-weight: 400; }
+  .note { margin-top: 18px; font-size: .85rem; color: var(--ink-soft); text-align: center; }
+
+  /* ギャラリー（写真はお店からもらって差し替える） */
+  .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  @media (max-width: 600px) { .gallery { grid-template-columns: repeat(2, 1fr); } }
+  .ph {
+    aspect-ratio: 1; border-radius: 10px;
+    display: grid; place-items: center;
+    font-size: .8rem; color: var(--ink-soft);
+    background: linear-gradient(135deg, #fde2ea, #f7d6e0);
+  }
+  .gallery img {
+    width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 10px;
+    transition: transform .2s;
+  }
+  .gallery img:hover { transform: scale(1.03); }
+  .more { text-align: center; margin-top: 28px; }
+
+  /* 耳つぼジュエリー */
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: center; }
+  @media (max-width: 720px) { .split { grid-template-columns: 1fr; } }
+  .split .ph { aspect-ratio: 4 / 3; }
+
+  /* 店舗情報 */
+  .info { width: 100%; border-collapse: collapse; background: #fff; border-radius: 18px; overflow: hidden; }
+  .info th, .info td { padding: 16px 20px; border-bottom: 1px solid var(--pink-light); text-align: left; vertical-align: top; }
+  .info th { width: 30%; background: #fff7f9; font-weight: 500; white-space: nowrap; }
+  .map { margin-top: 24px; border-radius: 18px; overflow: hidden; aspect-ratio: 16 / 9; }
+  .map iframe { width: 100%; height: 100%; border: 0; }
+
+  /* ご予約 */
+  .reserve { text-align: center; }
+  .reserve p { margin-bottom: 6px; }
+
+  footer { text-align: center; padding: 30px 20px 100px; font-size: .8rem; color: var(--ink-soft); }
+
+  /* スマホ用の固定予約ボタン */
+  .fixed-cta {
+    display: none;
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
+    padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+    background: rgba(255, 253, 252, .95);
+    border-top: 1px solid var(--pink);
+  }
+  .fixed-cta .btn { width: 100%; justify-content: center; }
+  @media (max-width: 720px) { .fixed-cta { display: block; } }
+</style>
+</head>
+<body>
+
+<header>
+  <a class="brand" href="#top">
+    <img class="logo" src="images/logo.jpg" alt="">
+    <span class="brand-name">R nail</span>
+  </a>
+  <nav>
+    <ul>
+      <li><a href="#feature">こだわり</a></li>
+      <li><a href="#menu">メニュー</a></li>
+      <li><a href="#gallery">デザイン</a></li>
+      <li><a href="#access">アクセス</a></li>
+      <li><a href="#reserve">ご予約</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- ファーストビュー -->
+  <div class="hero">
+    <div>
+      <img class="logo big" src="images/logo.jpg" alt="R nail">
+
+      <h1 class="hero-catch">施術時間・持ち・フォルムに<br>自信があります。</h1>
+      <p class="hero-sub">行橋市のネイルサロン・耳つぼジュエリー</p>
+      <div class="badges">
+        <span class="badge">当日予約 大歓迎</span>
+        <span class="badge">南行橋駅から徒歩5分</span>
+        <span class="badge">駐車場あり</span>
+        <span class="badge">メンズも歓迎</span>
+      </div>
+      <div class="cta">
+        <a class="btn btn-line" href="https://lin.ee/vrvpWn3" target="_blank" rel="noopener">LINEで予約・相談</a>
+        <a class="btn btn-insta" href="https://www.instagram.com/rnail.7/" target="_blank" rel="noopener">Instagramを見る</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- こだわり -->
+  <section id="feature">
+    <div class="inner">
+      <div class="ttl">
+        <p class="ttl-en">Concept</p>
+        <p class="ttl-ja">R nail のこだわり</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <p class="feature-num">01</p>
+          <h3>1時間前後で仕上げます</h3>
+          <p>ワンカラー、カラーグラデーション、フットネイルは1時間前後で施術できます。お仕事や家事の合間にもどうぞ。</p>
+        </div>
+        <div class="feature">
+          <p class="feature-num">02</p>
+          <h3>持ちとフォルム</h3>
+          <p>長くきれいに楽しめるように、持ちのよさと指先がきれいに見えるフォルムにこだわっています。</p>
+        </div>
+        <div class="feature">
+          <p class="feature-num">03</p>
+          <h3>当日予約 大歓迎</h3>
+          <p>「今日やりたい」と思ったら、LINEかInstagramのDMでお気軽にご連絡ください。平日の時間外もご相談ください。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- メニュー -->
+  <section id="menu" class="bg-pink">
+    <div class="inner">
+      <div class="ttl">
+        <p class="ttl-en">Menu</p>
+        <p class="ttl-ja">メニュー・料金</p>
+      </div>
+      <div class="menu">
+        <div class="menu-row">
+          <span class="menu-name">ラメ・ワンカラー</span>
+          <span class="menu-price">4,600円<small>（税込）</small></span>
+        </div>
+        <div class="menu-row">
+          <span class="menu-name">シンプルデザイン</span>
+          <span class="menu-price">5,200円〜<small>（税込）</small></span>
+        </div>
+        <div class="menu-row">
+          <span class="menu-name">定額デザイン<span class="menu-note">オフ代込み</span></span>
+          <span class="menu-price">6,800円〜<small>（税込）</small></span>
+        </div>
+        <div class="menu-row">
+          <span class="menu-name">付け替えオフ</span>
+          <span class="menu-price">600円<small>（税込）</small></span>
+        </div>
+        <div class="menu-row">
+          <span class="menu-name">フットネイル</span>
+          <span class="menu-price">要確認</span>
+        </div>
+        <div class="menu-row">
+          <span class="menu-name">耳つぼジュエリー</span>
+          <span class="menu-price">要確認</span>
+        </div>
+      </div>
+      <p class="note">デザインのご相談は、LINEかInstagramのDMで写真を送っていただくとスムーズです。</p>
+    </div>
+  </section>
+
+  <!-- ギャラリー -->
+  <section id="gallery">
+    <div class="inner">
+      <div class="ttl">
+        <p class="ttl-en">Design</p>
+        <p class="ttl-ja">デザイン</p>
+      </div>
+      <div class="gallery">
+        <img src="images/design_01.jpg" alt="クリスマスデザインのネイルチップ" loading="lazy">
+        <img src="images/design_02.jpg" alt="赤いラメのワンカラーネイル" loading="lazy">
+        <img src="images/design_03.jpg" alt="ボルドーとホワイトのデザインネイル" loading="lazy">
+        <img src="images/design_04.jpg" alt="ブラウンのフレンチネイル" loading="lazy">
+        <img src="images/design_05.jpg" alt="ハートとドットのデザインネイル" loading="lazy">
+        <img src="images/design_06.jpg" alt="ピンクのマグネットネイル" loading="lazy">
+      </div>
+      <div class="more">
+        <a class="btn btn-insta" href="https://www.instagram.com/rnail.7/" target="_blank" rel="noopener">最新のデザインはInstagramで</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 耳つぼジュエリー -->
+  <section class="bg-pink">
+    <div class="inner split">
+      <div class="ph">耳つぼジュエリーの写真</div>
+      <div>
+        <div class="ttl" style="text-align:left;margin-bottom:20px">
+          <p class="ttl-en">Ear Jewelry</p>
+          <p class="ttl-ja">耳つぼジュエリー</p>
+        </div>
+        <p>耳にキラキラのジュエリーをつける、ネイルと一緒に楽しめるメニューです。ネイルのついでにもお気軽にどうぞ。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 店舗情報 -->
+  <section id="access">
+    <div class="inner">
+      <div class="ttl">
+        <p class="ttl-en">Access</p>
+        <p class="ttl-ja">店舗情報</p>
+      </div>
+      <table class="info">
+        <tr><th>店名</th><td>R nail（アールネイル）</td></tr>
+        <tr><th>住所</th><td>福岡県行橋市北泉<br><small>くわしい場所はご予約のときにお伝えします</small></td></tr>
+        <tr><th>アクセス</th><td>南行橋駅から徒歩5分</td></tr>
+        <tr><th>駐車場</th><td>あり</td></tr>
+        <tr><th>営業時間</th><td>9:00〜18:00<br><small>平日の時間外はご相談ください</small></td></tr>
+        <tr><th>定休日</th><td>月曜日</td></tr>
+        <tr><th>ご予約</th><td>LINE・InstagramのDM</td></tr>
+      </table>
+      <div class="map">
+        <iframe src="https://www.google.com/maps?q=%E5%8D%97%E8%A1%8C%E6%A9%8B%E9%A7%85&z=15&output=embed" loading="lazy" title="南行橋駅周辺の地図"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ご予約 -->
+  <section id="reserve" class="bg-pink reserve">
+    <div class="inner">
+      <div class="ttl">
+        <p class="ttl-en">Reservation</p>
+        <p class="ttl-ja">ご予約・お問い合わせ</p>
+      </div>
+      <p>当日のご予約も大歓迎です。</p>
+      <p>LINEかInstagramのDMから、お気軽にどうぞ。</p>
+      <div class="cta">
+        <a class="btn btn-line" href="https://lin.ee/vrvpWn3" target="_blank" rel="noopener">LINEで予約・相談</a>
+        <a class="btn btn-insta" href="https://www.instagram.com/rnail.7/" target="_blank" rel="noopener">InstagramのDMで相談</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>R nail ｜ 福岡県行橋市北泉</p>
+  <p>&copy; R nail</p>
+</footer>
+
+<div class="fixed-cta">
+  <a class="btn btn-line" href="https://lin.ee/vrvpWn3" target="_blank" rel="noopener">LINEで予約・相談</a>
+</div>
+
+</body>
+</html>
